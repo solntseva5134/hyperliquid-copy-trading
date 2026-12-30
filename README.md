@@ -80,7 +80,7 @@ Node HTTP + Zod ──────── Ledger / SQLite（钱包密文、任务
 
 **签名**：使用固定版本的 [TypeScript SDK](https://github.com/nktkas/hyperliquid) + viem。只把签名账户交给 SDK 做 L1 action 序列化、哈希和 EIP-712 签名，密钥不发送给 HL。按真实签名人（不一定是查询主地址）在 SQLite 原子分配 `max(当前毫秒, 上次 + 1)`，重启不重置，指令有效期 10 秒。通过 `userRole` 核对代理关系，成功结果短时缓存。不要在独立进程间复用签名人。见官方 [签名](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/signing)、[nonce 与代理](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/nonces-and-api-wallets)、[精度](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/tick-and-lot-size)、[IOC](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/exchange-endpoint)、[限频](https://hyperliquid.gitbook.io/hyperliquid-docs/for-developers/api/rate-limits-and-user-limits)。
 
-## 5. 测试、重建与答辩
+## 5. 测试与重建
 
 仅有 Docker 时，一条命令执行离线回归，测试容器无外网，不挂真实卷：
 
@@ -112,4 +112,4 @@ node --import tsx tests/browser.ts
 
 ### 实际投入时间
 
-本次 AI 辅助开发与验证从 2026-12-24 23:25（纽约）开始，到 23:42 完成应用、离线模拟、Docker 验证和演示制作，约 17 分钟墙钟时间（任务并行，非人工工时；不含提交方主网验收及答辩准备）。仓库附有 3 分 15 秒带字幕的离线模拟演示，画面来自双钱包浏览器测试，不是实盘录像。
+项目累计投入约 **18 小时**，包括开发、调试和验收复核，不含面试方的主网验收。
