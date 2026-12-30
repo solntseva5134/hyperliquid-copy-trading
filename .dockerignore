@@ -1,0 +1,17 @@
+*
+!package.json
+!package-lock.json
+!tsconfig*.json
+!src/
+!web/
+!tests/
+.env*
+**/node_modules
+**/dist
+**/.DS_Store
+!.env.example
+!docker-compose.yml
+!.dockerignore
+!scripts/
+!release/
+**/.vite

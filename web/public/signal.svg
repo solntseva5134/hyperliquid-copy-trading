@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 680 330" fill="none">
+  <defs>
+    <pattern id="grid" patternUnits="userSpaceOnUse" width="94" height="54">
+      <path d="m0 0 94 54M0 54 94 0" stroke="#4da399" opacity=".21" stroke-width=".8"/>
+      <circle cx="47" cy="27" r="1.35" fill="#63bfb0" opacity=".46"/>
+    </pattern>
+    <linearGradient id="fade">
+      <stop stop-color="#000"/><stop offset=".29" stop-color="white"/><stop offset=".93" stop-color="white"/><stop offset="1" stop-color="#bbb"/>
+    </linearGradient>
+    <mask id="veil"><rect width="680" height="330" fill="url(#fade)"/></mask>
+    <linearGradient id="edge">
+      <stop stop-color="#285b5e"/><stop offset=".06" stop-color="#153438"/><stop offset=".4" stop-color="#255152"/>
+      <stop offset=".5" stop-color="#427273"/><stop offset=".57" stop-color="#1b4144"/><stop offset="1" stop-color="#132c31"/>
+    </linearGradient>
+    <linearGradient id="base" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#234948"/><stop offset=".55" stop-color="#10272b"/><stop offset="1" stop-color="#317673"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2=".8" y2="1">
+      <stop stop-color="#18534e"/><stop offset=".32" stop-color="#1f6b5c"/><stop offset=".66" stop-color="#0b413d"/><stop offset="1" stop-color="#11685a"/>
+    </linearGradient>
+    <linearGradient id="light">
+      <stop stop-color="#36c2aa"/><stop offset=".09" stop-color="#a3ffe2"/><stop offset=".22" stop-color="#45d6ac"/>
+      <stop offset=".5" stop-color="#b0ffed"/><stop offset=".72" stop-color="#27b89c"/><stop offset="1" stop-color="#82ffdb"/>
+    </linearGradient>
+    <linearGradient id="line">
+      <stop stop-color="#267a73" stop-opacity="0"/><stop offset=".44" stop-color="#59e5be"/>
+      <stop offset=".74" stop-color="#49d9ae"/><stop offset="1" stop-color="#267a73" stop-opacity=".37"/>
+    </linearGradient>
+    <radialGradient id="bloom">
+      <stop stop-color="#00ffd0" stop-opacity=".43"/><stop offset="1" stop-color="#00e4bc" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="glow" x="-1" y="-1" width="3" height="3">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <path id="sheet" d="M-150 -8 -17 -84Q0 -94 17 -84L150 -8Q164 0 150 8L17 84Q0 94 -17 84L-150 8Q-164 0 -150 -8Z"/>
+    <path id="thickness" d="M-157 0V10Q-157 14 -150 18L-17 94Q0 104 17 94L150 18Q157 14 157 10V0"/>
+    <g id="layer">
+      <use xlink:href="#thickness" fill="url(#edge)" stroke="#337872"/>
+      <use xlink:href="#sheet" fill="url(#base)" stroke="#5ebba7" stroke-width="1.25"/>
+      <path d="M-122 29 -86 50M112 35l5 -3m4 -2 5 -3m4 -2 5 -3" stroke-linecap="round" stroke="#4dddbb" stroke-width="2"/>
+    </g>
+    <g id="pulse">
+      <ellipse rx="34" ry="23" fill="url(#bloom)"/>
+      <ellipse rx="13" ry="7" stroke="#38bea5" opacity=".46"/>
+      <ellipse rx="6" ry="3.4" fill="#7af8d1" stroke="#b7ffed"/>
+    </g>
+    <g id="data">
+      <path d="m-44 25 71 -40m-56 43 70 -40m-51 44 32 -18" stroke="#52cdb0" opacity=".35" stroke-width="2"/>
+      <path d="m-32 28 37 -21" stroke="#6cf6ce" stroke-width="2"/>
+    </g>
+    <g id="mark" fill="url(#light)">
+      <path d="M2 11 11 5.5v19L2 30z" />
+      <path d="m14 5.5 8 5v20l-8-5z" />
+      <path d="m25 10.5 9-5.5v19.5l-9 5.5z" />
+    </g>
+  </defs>
+  <g mask="url(#veil)">
+    <rect width="680" height="330" fill="url(#grid)"/>
+    <ellipse cx="375" cy="178" rx="290" ry="145" fill="url(#bloom)" opacity=".42"/>
+    <g stroke="url(#line)" stroke-width="1.4">
+      <path d="m28 173 113 -65 47 27 102 -59m42 186L141 152 0 233M446 41 517 81 658 0m-189 108 95 54 116 -67"/>
+      <path d="m680 203 -69 -40 -47 26 -78 -45M680 313l-116 -67 -47 27 -79 -46M94 324l141 -81 47 27 80 -46"/>
+      <path d="m47 27 188 108m-94 162 94 -54m235 -81L658 54" stroke-dasharray="3 5"/>
+    </g>
+    <use xlink:href="#pulse" x="188" y="135"/>
+    <use xlink:href="#pulse" x="517" y="81"/>
+    <use xlink:href="#pulse" x="564" y="189"/>
+    <use xlink:href="#pulse" x="235" y="243"/>
+    <use xlink:href="#data" x="140" y="179"/>
+    <use xlink:href="#data" x="588" y="219"/>
+    <path d="M376 0v330m188 -330v189M188 0v135m47 108v87m282 -249V0" stroke="#48c4b1" opacity=".3" stroke-dasharray="3 4"/>
+    <g transform="translate(376 203)">
+      <use xlink:href="#sheet" transform="translate(0 13) scale(1.18)" stroke="#4a9789" stroke-dasharray="4 5"/>
+      <use xlink:href="#layer"/>
+      <use xlink:href="#sheet" stroke="#46ffd0" stroke-width="4" filter="url(#glow)" transform="translate(0 -18)" opacity=".6"/>
+      <use xlink:href="#sheet" transform="translate(0 -18)" stroke="#63efd0" stroke-width=".9" opacity=".86"/>
+      <use xlink:href="#layer" y="-42"/>
+      <use xlink:href="#sheet" stroke="#46ffd0" stroke-width="5" filter="url(#glow)" transform="translate(0 -60)" opacity=".8"/>
+      <use xlink:href="#sheet" transform="translate(0 -60)" stroke="#63efd0"/>
+      <g transform="translate(0 -84)">
+        <use xlink:href="#thickness" fill="url(#edge)" stroke="#39b49c"/>
+        <use xlink:href="#sheet" fill="url(#glass)" stroke="url(#light)" stroke-width="1.7"/>
+        <use xlink:href="#sheet" fill="url(#grid)" opacity=".45"/>
+        <use xlink:href="#sheet" transform="scale(.9)" stroke="#90ffdc" opacity=".28" stroke-width=".9"/>
+        <path d="M-128 21 -95 40M112 35l5 -3m4 -2 5 -3m4 -2 5 -3" stroke-linecap="round" stroke="#88ffe2" stroke-width="2"/>
+        <g transform="matrix(3.7 -2.1 3.7 2.1 -132 0)">
+          <use xlink:href="#mark" filter="url(#glow)" opacity=".4"/>
+          <use xlink:href="#mark" stroke="#0c443e" stroke-width=".8" transform="translate(-.55 .55)"/>
+          <use xlink:href="#mark" stroke="#c6ffeb" stroke-width=".22"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>
